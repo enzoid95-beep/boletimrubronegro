@@ -2,6 +2,112 @@
   "temporada": 2026,
   "partidas": [
     {
+      "id": "2026-11-04-gremio",
+      "data": "2026-11-04",
+      "adversario": "Grêmio",
+      "mandante": true,
+      "competicao": "Brasileirão",
+      "golsFla": 3,
+      "golsAdv": 1,
+      "atuacoes": [
+        {
+          "jogador": "rossi",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "varela",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "leo-ortiz",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "leo-pereira",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "ayrton-lucas",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "emerson-royal",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "pulgar",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "arrascaeta",
+          "nota": 8,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "carrascal",
+          "nota": 8,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "jorginho",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "luiz-araujo",
+          "nota": 5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "pedro",
+          "nota": 8.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "samuel-lino",
+          "nota": 8,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "bruno-henrique",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "joaquin-freitas",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        }
+      ],
+      "calendarioId": "bra-34",
+      "hora": "19:30",
+      "rodada": 34,
+      "estadio": "Maracanã",
+      "cidade": "Rio de Janeiro"
+    },
+    {
       "id": "2026-10-29-vasco",
       "data": "2026-10-29",
       "adversario": "Vasco",
