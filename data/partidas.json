@@ -2,6 +2,117 @@
   "temporada": 2026,
   "partidas": [
     {
+      "id": "2026-11-21-palmeiras",
+      "data": "2026-11-21",
+      "adversario": "Palmeiras",
+      "mandante": false,
+      "competicao": "Brasileirão",
+      "golsFla": 1,
+      "golsAdv": 1,
+      "atuacoes": [
+        {
+          "jogador": "rossi",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "varela",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "leo-ortiz",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "ayrton-lucas",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "danilo",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "alex-sandro",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "vitao",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "saul",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "arrascaeta",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "carrascal",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "lucas-paqueta",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "jorginho",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "samuel-lino",
+          "nota": 8.5,
+          "gols": 1,
+          "assist": 0
+        },
+        {
+          "jogador": "bruno-henrique",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 1
+        },
+        {
+          "jogador": "pedro",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "plata",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        }
+      ],
+      "calendarioId": "bra-36",
+      "rodada": 36,
+      "estadio": "Nubank Parque",
+      "cidade": "São Paulo"
+    },
+    {
       "id": "2026-11-18-athletico-pr",
       "data": "2026-11-18",
       "adversario": "Athletico-PR",
