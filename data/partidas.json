@@ -2,6 +2,111 @@
   "temporada": 2026,
   "partidas": [
     {
+      "id": "2026-11-28-coritiba",
+      "data": "2026-11-28",
+      "adversario": "Coritiba",
+      "mandante": false,
+      "competicao": "Brasileirão",
+      "golsFla": 2,
+      "golsAdv": 2,
+      "atuacoes": [
+        {
+          "jogador": "andrew",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "leo-ortiz",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "ayrton-lucas",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "emerson-royal",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "vitao",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "jorginho",
+          "nota": 7,
+          "gols": 0,
+          "assist": 1
+        },
+        {
+          "jogador": "pulgar",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "arrascaeta",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "carrascal",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "lucas-paqueta",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "samuel-lino",
+          "nota": 8,
+          "gols": 1,
+          "assist": 0
+        },
+        {
+          "jogador": "pedro",
+          "nota": 7,
+          "gols": 1,
+          "assist": 0
+        },
+        {
+          "jogador": "luiz-araujo",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "valencia",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "joaquin-freitas",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        }
+      ],
+      "calendarioId": "bra-37",
+      "rodada": 37,
+      "estadio": "Couto Pereira",
+      "cidade": "Curitiba"
+    },
+    {
       "id": "2026-11-21-palmeiras",
       "data": "2026-11-21",
       "adversario": "Palmeiras",
