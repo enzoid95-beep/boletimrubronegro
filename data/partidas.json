@@ -2,6 +2,117 @@
   "temporada": 2026,
   "partidas": [
     {
+      "id": "2026-11-18-athletico-pr",
+      "data": "2026-11-18",
+      "adversario": "Athletico-PR",
+      "mandante": true,
+      "competicao": "Brasileirão",
+      "golsFla": 2,
+      "golsAdv": 1,
+      "atuacoes": [
+        {
+          "jogador": "rossi",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "varela",
+          "nota": 7,
+          "gols": 0,
+          "assist": 1
+        },
+        {
+          "jogador": "leo-ortiz",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "leo-pereira",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "ayrton-lucas",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "alex-sandro",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "jorginho",
+          "nota": 8,
+          "gols": 1,
+          "assist": 0
+        },
+        {
+          "jogador": "carrascal",
+          "nota": 8,
+          "gols": 1,
+          "assist": 0
+        },
+        {
+          "jogador": "pulgar",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "saul",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "arrascaeta",
+          "nota": 7.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "pedro",
+          "nota": 7,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "samuel-lino",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "plata",
+          "nota": 6,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "bruno-henrique",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        },
+        {
+          "jogador": "joaquin-freitas",
+          "nota": 6.5,
+          "gols": 0,
+          "assist": 0
+        }
+      ],
+      "calendarioId": "bra-35",
+      "rodada": 35,
+      "estadio": "Maracanã",
+      "cidade": "Rio de Janeiro"
+    },
+    {
       "id": "2026-11-04-gremio",
       "data": "2026-11-04",
       "adversario": "Grêmio",
